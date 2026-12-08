@@ -1,0 +1,2 @@
+{"step_id": "s3", "ts": "2026-12-09T10:00:00Z", "modality": "text", "kind": "propose", "ref": "-", "note": "Propose a refund-window correction"}
+{"step_id": "s3", "ts": "2026-12-09T10:02:00Z", "modality": "text", "kind": "blocked", "ref": "-", "note": "Blocked: refund policy wording still says 14 days"}

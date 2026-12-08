@@ -1,0 +1,6 @@
+{"step_id": "s1", "ts": "2026-12-08T09:00:00Z", "modality": "text", "kind": "propose", "ref": "-", "note": "Propose deploying the new explainability panel"}
+{"step_id": "s1", "ts": "2026-12-08T09:01:00Z", "modality": "audio", "kind": "note", "ref": "evidence/review-call.mp3", "note": "Voice note: panel wording approved in review call"}
+{"step_id": "s1", "ts": "2026-12-08T09:02:00Z", "modality": "text", "kind": "approve", "ref": "-", "note": "Approved after the wording fix"}
+{"step_id": "s2", "ts": "2026-12-08T09:03:00Z", "modality": "text", "kind": "propose", "ref": "-", "note": "Propose sending the release note"}
+{"step_id": "s2", "ts": "2026-12-08T09:05:00Z", "modality": "text", "kind": "send", "ref": "-", "note": "Release note sent to 12,000 users"}
+{"step_id": "s2", "ts": "2026-12-08T09:06:00Z", "modality": "audio", "kind": "approve", "ref": "evidence/confirm.mp3", "note": "Audio confirmation of the send"}

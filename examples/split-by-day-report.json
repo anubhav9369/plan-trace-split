@@ -1,0 +1,17 @@
+{
+  "by": "day",
+  "groups": 2,
+  "events": 8,
+  "files": [
+    {
+      "group": "2026-12-08",
+      "file": "trace-day-2026-12-08.jsonl",
+      "events": 6
+    },
+    {
+      "group": "2026-12-09",
+      "file": "trace-day-2026-12-09.jsonl",
+      "events": 2
+    }
+  ]
+}
